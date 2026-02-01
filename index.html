@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Vidal iPhones</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg,#e6f0ff,#ffffff);
+  color:#0a1a2f;
+}
+
+header {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 40px;
+  background:white;
+  box-shadow:0 10px 30px rgba(0,0,0,0.05);
+}
+
+.logo {
+  font-size:28px;
+  font-weight:700;
+  color:#0066ff;
+}
+
+.hero {
+  text-align:center;
+  padding:80px 20px;
+}
+
+.hero h1 {
+  font-size:48px;
+  color:#0066ff;
+}
+
+.hero p {
+  font-size:18px;
+  margin:15px 0 30px;
+}
+
+.hero a {
+  padding:16px 36px;
+  background:#0066ff;
+  color:white;
+  border-radius:40px;
+  text-decoration:none;
+  font-weight:600;
+}
+
+.produtos {
+  padding:60px 40px;
+  max-width:1200px;
+  margin:auto;
+}
+
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:30px;
+}
+
+.card {
+  background:white;
+  border-radius:24px;
+  padding:20px;
+  box-shadow:0 20px 40px rgba(0,102,255,0.15);
+  transition:.4s;
+}
+
+.card:hover {
+  transform:translateY(-10px);
+}
+
+.card img {
+  width:100%;
+  margin-bottom:15px;
+}
+
+.card h3 {
+  color:#0066ff;
+  margin-bottom:5px;
+}
+
+.card span {
+  font-weight:700;
+  display:block;
+  margin-bottom:10px;
+}
+
+.card button {
+  width:100%;
+  padding:14px;
+  border:none;
+  border-radius:20px;
+  background:#0066ff;
+  color:white;
+  font-weight:600;
+  cursor:pointer;
+}
+footer {
+  text-align:center;
+  padding:30px;
+  background:#f2f6ff;
+  margin-top:60px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Vidal iPhones</div>
+</header>
+
+<section class="hero">
+  <h1>iPhones Originais</h1>
+  <p>Compra segura • Entrega rápida • Atendimento direto</p>
+  <a href="https://wa.me/5584987551485" target="_blank">Comprar no WhatsApp</a>
+</section>
+
+<section class="produtos">
+  <div class="grid">
+
+    <div class="card">
+      <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOEAAADhCAYAAAB7nRzVAAAACXBIWXMAAAsSAAALEgHS3X78AAAgAElEQVR4nOy9e5BcVZ3n/7/7ZkZndmZ2Zk7n0..." alt="iPhone 11">
+      <h3>iPhone 11</h3>
+      <span>R$ 1.999,00</span>
+      <button>Comprar</button>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  Av. Amintas Barros, 3700 – Sala 710 | Torre B – Natal/RN  
+  <br>Instagram: @vidaliphones
+</footer>
+
+</body>
+</html>
